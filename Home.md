@@ -9,3 +9,6 @@
 ### sitemap 
 ### review 
 ### richtext editor 
+### social login 
+## Setup S3 for storage Images 
+## Deploy on production 
