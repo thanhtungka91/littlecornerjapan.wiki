@@ -10,6 +10,8 @@
 ### review 
 ### richtext editor 
 ### social login 
-### pages 
+### [pages](https://github.com/thanhtungka91/littlecornerjapan/wiki/page)
+***
+ 
 ## Setup S3 for storage Images 
 ## Deploy on production 
