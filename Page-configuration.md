@@ -1,4 +1,4 @@
-# page extension 
+# Page Extension configure 
 1. create html page in folder 
 views/layouts/spree/shared/_about.html.erb
 2. setting in page admin 
