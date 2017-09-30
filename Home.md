@@ -10,5 +10,6 @@
 ### review 
 ### richtext editor 
 ### social login 
+### pages 
 ## Setup S3 for storage Images 
 ## Deploy on production 
